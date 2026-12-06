@@ -1,0 +1,4 @@
+Method,Batch Size,Test Accuracy,Time
+Batch GD,2000,0.116,0.687640905380249
+Stochastic GD,1,0.765,4.3339948654174805
+Mini-batch GD,128,0.156,0.601407527923584

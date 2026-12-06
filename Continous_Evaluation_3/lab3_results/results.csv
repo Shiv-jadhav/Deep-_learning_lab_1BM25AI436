@@ -1,0 +1,5 @@
+Model,Test Accuracy (%)
+Plain CNN,46.40
+Residual CNN,50.50
+Frozen MobileNet,79.40
+Partial Fine-Tuning,82.10

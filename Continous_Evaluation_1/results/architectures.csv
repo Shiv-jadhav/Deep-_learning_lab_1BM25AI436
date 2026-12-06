@@ -1,0 +1,3 @@
+Architecture,Test Accuracy,Training Time
+Plain MLP,0.757,1.3222718238830566
+Residual MLP,0.802,1.2892251014709473

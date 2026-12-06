@@ -1,0 +1,5 @@
+Method,Dropout,Weight Decay,Test Accuracy
+Baseline,0.0,0.0,0.768
+Dropout,0.3,0.0,0.744
+L2 Regularization,0.0,0.0001,0.756
+Data Augmentation,,,0.74

@@ -1,0 +1,9 @@
+Optimizer,Schedule,Test Accuracy
+SGD Momentum,Constant,0.732
+SGD Momentum,Cosine,0.668
+Nesterov,Constant,0.705
+Nesterov,Cosine,0.675
+RMSprop,Constant,0.767
+RMSprop,Cosine,0.769
+Adam,Constant,0.774
+Adam,Cosine,0.77
